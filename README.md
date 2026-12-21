@@ -25,6 +25,7 @@
 1. MySQL workbranch
 1. [SourceTree](https://www.sourcetreeapp.com/)
 1. [WireShark](https://www.wireshark.org/download.html)
+2. [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 
 ### Comercial softwares
 1. [JetBrains - IntelliJ IDEA](https://www.jetbrains.com/idea)
